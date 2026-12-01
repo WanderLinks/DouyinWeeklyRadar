@@ -7,7 +7,7 @@ DouyinWeeklyRadar — DJI 校园抖音雷达（Windows 成品包）
 ## 内容
 
 - `DouyinWeeklyRadar/` — 解压后的完整程序目录（213 个文件），主程序为 `DouyinWeeklyRadar/DouyinWeeklyRadar.exe`，使用说明见目录内的《安装与使用教程.md》
-- `DouyinWeeklyRadar_0_5upf.zip` — 原始打包文件（20 MB），解压后即为上述目录
+- `DouyinWeeklyRadar_0_5upf.zip` — 打包文件（约 20 MB），解压后即为上述目录；内容与 yi 提供的原始 zip 逐文件核对一致（原始 zip 直传通道不稳，此份由电脑上的程序目录重新打包）
 
 ## 运行
 
